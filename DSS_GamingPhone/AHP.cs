@@ -25,6 +25,7 @@ class AHP
             double sum = 0;
             for (int j = 0; j < n; j++)
                 sum += norm[i, j];
+
             weight[i] = sum / n;
         }
 
